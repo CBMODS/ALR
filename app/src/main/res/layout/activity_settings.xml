@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/alrBg"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:background="?attr/alrSurface"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/btnBack"
+            android:layout_width="48dp"
+            android:layout_height="match_parent"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:gravity="center"
+            android:text="‹"
+            android:textColor="?attr/alrText"
+            android:textSize="28sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/settings"
+            android:textColor="?attr/alrText"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                style="@style/AlrSectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/appearance" />
+
+            <Switch
+                android:id="@+id/swLight"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="@string/theme_light"
+                android:textColor="?attr/alrText" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/font_size"
+                    android:textColor="?attr/alrText"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/btnFontMinus"
+                    android:layout_width="44dp"
+                    android:layout_height="40dp"
+                    android:background="?attr/alrSurface2"
+                    android:gravity="center"
+                    android:text="−"
+                    android:textColor="?attr/alrText"
+                    android:textSize="20sp" />
+
+                <TextView
+                    android:id="@+id/txtFontSize"
+                    android:layout_width="56dp"
+                    android:layout_height="40dp"
+                    android:gravity="center"
+                    android:text="14"
+                    android:textColor="?attr/alrText"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/btnFontPlus"
+                    android:layout_width="44dp"
+                    android:layout_height="40dp"
+                    android:background="?attr/alrSurface2"
+                    android:gravity="center"
+                    android:text="+"
+                    android:textColor="?attr/alrText"
+                    android:textSize="20sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/language"
+                    android:textColor="?attr/alrText"
+                    android:textSize="15sp" />
+
+                <Spinner
+                    android:id="@+id/spLanguage"
+                    android:layout_width="170dp"
+                    android:layout_height="48dp"
+                    android:background="?attr/alrSurface2"
+                    android:paddingLeft="10dp"
+                    android:paddingRight="10dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/rowStyles"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/alrSurface"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:minHeight="48dp"
+                android:orientation="horizontal"
+                android:paddingLeft="6dp"
+                android:paddingTop="8dp"
+                android:paddingRight="6dp"
+                android:paddingBottom="8dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/styles_title"
+                    android:textColor="?attr/alrText"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="›"
+                    android:textColor="?attr/alrAccent"
+                    android:textSize="20sp" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/AlrSectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/sessions_section" />
+
+            <Switch
+                android:id="@+id/swRestore"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="@string/restore_sessions"
+                android:textColor="?attr/alrText" />
+
+            <Switch
+                android:id="@+id/swCompat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="@string/compat_mode"
+                android:textColor="?attr/alrText" />
+
+            <Switch
+                android:id="@+id/swKeepAwake"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="@string/keep_awake"
+                android:textColor="?attr/alrText" />
+
+            <TextView
+                style="@style/AlrSectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/storage_access" />
+
+            <TextView
+                android:id="@+id/txtStorageAccess"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="?attr/alrMuted"
+                android:textSize="13sp" />
+
+            <Button
+                android:id="@+id/btnStorageAccess"
+                style="@style/AlrButtonSecondary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="left|center_vertical"
+                android:text="@string/grant_storage" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="6dp"
+                android:text="@string/storage_shared_hint"
+                android:textColor="?attr/alrMuted"
+                android:textSize="12sp" />
+
+            <TextView
+                style="@style/AlrSectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/api_http" />
+
+            <Switch
+                android:id="@+id/swApi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="@string/api_enabled"
+                android:textColor="?attr/alrText" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingTop="4dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/api_port"
+                    android:textColor="?attr/alrMuted"
+                    android:textSize="14sp" />
+
+                <EditText
+                    android:id="@+id/editPort"
+                    android:layout_width="100dp"
+                    android:layout_height="44dp"
+                    android:layout_marginLeft="12dp"
+                    android:background="?attr/alrSurface2"
+                    android:inputType="number"
+                    android:maxLength="5"
+                    android:paddingLeft="10dp"
+                    android:paddingRight="10dp"
+                    android:textColor="?attr/alrText"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingTop="12dp"
+                android:text="@string/api_token"
+                android:textColor="?attr/alrMuted"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/txtToken"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/alrSurface2"
+                android:fontFamily="monospace"
+                android:padding="10dp"
+                android:textColor="?attr/alrText"
+                android:textIsSelectable="true"
+                android:textSize="11sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingTop="6dp">
+
+                <Button
+                    android:id="@+id/btnCopyToken"
+                    style="@style/AlrButtonSecondary"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/copy_token" />
+
+                <Button
+                    android:id="@+id/btnRegenToken"
+                    style="@style/AlrButtonSecondary"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/regenerate_token" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txtApiHint"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="6dp"
+                android:text="@string/api_hint_default"
+                android:textColor="?attr/alrMuted"
+                android:textSize="12sp" />
+
+            <TextView
+                style="@style/AlrSectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/storage" />
+
+            <TextView
+                android:id="@+id/txtStorage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="?attr/alrText"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/btnClearDownloads"
+                style="@style/AlrButtonSecondary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="left|center_vertical"
+                android:text="@string/clear_downloads" />
+
+            <TextView
+                style="@style/AlrSectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/about" />
+
+            <TextView
+                android:id="@+id/txtAbout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="?attr/alrMuted"
+                android:textSize="13sp" />
+
+            <Button
+                android:id="@+id/btnLicenses"
+                style="@style/AlrButtonSecondary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="left|center_vertical"
+                android:text="@string/licenses" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

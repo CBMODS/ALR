@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="alrBg" format="color" />
+    <attr name="alrSurface" format="color" />
+    <attr name="alrSurface2" format="color" />
+    <attr name="alrText" format="color" />
+    <attr name="alrMuted" format="color" />
+    <attr name="alrAccent" format="color" />
+    <attr name="alrAccentDim" format="color" />
+    <attr name="alrDanger" format="color" />
+    <attr name="alrBorder" format="color" />
+    <attr name="alrTerminalBg" format="color" />
+    <attr name="alrTerminalFg" format="color" />
+</resources>

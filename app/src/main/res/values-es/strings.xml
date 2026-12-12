@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ALR</string>
+    <string name="app_subtitle">Android Linux Runtime</string>
+
+    <string name="sessions">Sesiones</string>
+    <string name="distributions">Distribuciones</string>
+    <string name="new_session">Nueva sesión</string>
+    <string name="settings">Ajustes</string>
+    <string name="install">Instalar</string>
+    <string name="reinstall">Reinstalar</string>
+    <string name="remove">Eliminar</string>
+    <string name="uninstall">Desinstalar</string>
+    <string name="removing_distro">Eliminando %1$s…</string>
+    <string name="distro_removed">Se eliminó %1$s</string>
+    <string name="remove_error_title">No se pudo eliminar</string>
+    <string name="open">Abrir</string>
+    <string name="cancel">Cancelar</string>
+    <string name="close">Cerrar</string>
+    <string name="rename">Renombrar</string>
+    <string name="restart">Reiniciar</string>
+    <string name="copy_all">Copiar todo</string>
+    <string name="paste">Pegar</string>
+    <string name="no_sessions">No hay sesiones activas.\nCrea una para empezar.</string>
+    <string name="no_sessions_short">No hay sesiones activas</string>
+    <string name="no_distros">Instala una distribución ARM64 para comenzar.</string>
+    <string name="installed">Instalada</string>
+    <string name="not_installed">No instalada</string>
+    <string name="installing">Instalando…</string>
+    <string name="running">en ejecución</string>
+    <string name="exited">finalizada</string>
+    <string name="stopped">detenida</string>
+    <string name="preparing">Preparando…</string>
+
+    <string name="language">Idioma</string>
+    <string name="language_system">Predeterminado del sistema</string>
+    <string name="language_english">English</string>
+    <string name="language_spanish">Español</string>
+
+    <string name="theme_light">Tema claro</string>
+    <string name="restore_sessions">Restaurar sesiones tras reinicio</string>
+    <string name="compat_mode">Modo compatibilidad PRoot (sin seccomp)</string>
+    <string name="compat_restarted">%1$d sesión(es) reiniciada(s)</string>
+    <string name="compat_no_sessions">No hay sesiones activas que reiniciar</string>
+    <string name="keep_awake">Mantener CPU activa</string>
+
+    <string name="api_enabled">API HTTP local (127.0.0.1)</string>
+    <string name="api_http">API HTTP</string>
+    <string name="api_port">Puerto</string>
+    <string name="api_token">Token</string>
+    <string name="copy_token">Copiar token</string>
+    <string name="regenerate_token">Regenerar token</string>
+    <string name="api_hint_default">Escucha solo en 127.0.0.1. Requiere la cabecera Authorization: Bearer &lt;token&gt;.</string>
+    <string name="api_active_hint">Activa solo en 127.0.0.1:%1$d. Requiere Authorization: Bearer &lt;token&gt;.</string>
+    <string name="api_inactive_hint">Desactivada. Al activarla escucha solo en 127.0.0.1 y exige token.</string>
+    <string name="api_started">API activa en 127.0.0.1:%1$d</string>
+    <string name="api_start_error">No se pudo iniciar: %1$s</string>
+    <string name="api_restart_error">No se pudo reiniciar la API: %1$s</string>
+    <string name="invalid_port">Puerto inválido (1024-65535)</string>
+    <string name="token_copied">Token copiado</string>
+    <string name="token_regenerated">Token regenerado</string>
+
+    <string name="font_size">Tamaño de fuente</string>
+    <string name="font_size_plus">Fuente +</string>
+    <string name="font_size_minus">Fuente −</string>
+    <string name="font_value">Fuente: %1$d</string>
+
+    <string name="storage">Almacenamiento</string>
+    <string name="clear_downloads">Limpiar descargas</string>
+    <string name="clear_downloads_message">Se eliminarán los archivos comprimidos descargados. Las distribuciones instaladas no se modifican.</string>
+    <string name="clear">Limpiar</string>
+    <string name="storage_summary">RootFS instalados: %1$s\nDescargas: %2$s\nTotal ALR: %3$s</string>
+
+    <string name="about">Acerca de</string>
+    <string name="licenses">Licencias</string>
+    <string name="about_text">ALR %1$s · arm64-v8a\nPRoot 5.1.107.104 · motor Linux sin root\nTerminal: termux terminal-emulator/view (Apache-2.0)\nRootFS: Alpine, Debian, Ubuntu, Kali y Fedora oficiales (aarch64)\nDatos en almacenamiento privado de la aplicación.</string>
+
+    <string name="stop_all">Detener todo</string>
+    <string name="keyboard">Teclado</string>
+    <string name="paste_text">Pegar</string>
+    <string name="copy_text">Copiar</string>
+    <string name="text_selection_more">Más…</string>
+    <string name="session_name">Nombre de la sesión</string>
+    <string name="choose_distro">Elige una distribución</string>
+    <string name="terminal">Terminal</string>
+    <string name="menu">Menú</string>
+    <string name="back">Volver</string>
+
+    <string name="download_first">Descarga Alpine, Debian, Ubuntu, Kali o Fedora ARM64 para crear tu primera sesión.</string>
+    <string name="start">Iniciar</string>
+    <string name="save">Guardar</string>
+    <string name="ok">OK</string>
+    <string name="install_distro_title">Instalar %1$s</string>
+    <string name="reinstall_distro_title">Reinstalar %1$s</string>
+    <string name="install_distro_message">Se descargará el rootfs oficial ARM64 (aarch64), aproximadamente %1$s, y se extraerá en el almacenamiento privado de ALR.\n\nSe verificará su checksum antes de instalar.</string>
+    <string name="cancel_install">Cancelar instalación</string>
+    <string name="remove_distro_title">Eliminar %1$s</string>
+    <string name="remove_distro_message">Se eliminará el rootfs y todos los paquetes instalados. Las sesiones activas se cerrarán. Esta acción no se puede deshacer.</string>
+    <string name="close_session_title">Cerrar %1$s</string>
+    <string name="close_session_message">El proceso de esta sesión se detendrá. Las demás sesiones no se verán afectadas.</string>
+    <string name="start_session_error">No se pudo iniciar la sesión</string>
+    <string name="restart_session_error">No se pudo reiniciar la sesión</string>
+    <string name="install_error_title">Error de instalación</string>
+    <string name="distro_installed">Distribución instalada</string>
+    <string name="session_finished">Una sesión ha finalizado</string>
+    <string name="process_finished">Proceso finalizado</string>
+    <string name="contents_copied">Contenido copiado</string>
+    <string name="read_failed">No se pudo leer %1$s</string>
+    <string name="no_distro_installed">%1$s no está instalada</string>
+
+    <string name="appearance">Apariencia</string>
+    <string name="sessions_section">Sesiones</string>
+    <string name="storage_access">Acceso a almacenamiento</string>
+    <string name="grant_storage">Conceder acceso</string>
+    <string name="storage_access_message">Abre los ajustes del sistema y permite el acceso a todos los archivos para que ALR pueda leer y escribir en el almacenamiento compartido de esta versión de Android.</string>
+    <string name="storage_access_granted">Acceso al almacenamiento compartido concedido (%1$s)</string>
+    <string name="storage_access_denied">Acceso al almacenamiento compartido no concedido</string>
+    <string name="storage_access_open_settings">Abrir ajustes del sistema</string>
+    <string name="storage_shared_hint">Montado dentro de Linux como /sdcard y /storage/emulated/0.</string>
+
+    <string name="size_variable">variable</string>
+    <string name="distro_status">v%1$s · %2$s · %3$s</string>
+    <string name="close_terminal_message">El proceso de esta sesión se detendrá. Las demás sesiones seguirán activas.</string>
+    <string name="stop_all_message">Se cerrarán todas las sesiones activas.</string>
+    <string name="unknown_distro">Distribución desconocida: %1$s</string>
+    <string name="create_session_failed">No se pudo crear la sesión</string>
+    <string name="session_not_found">Sesión no encontrada</string>
+    <string name="proot_start_error">No se pudo iniciar PRoot: %1$s</string>
+    <string name="install_already_running">La instalación ya está en curso</string>
+    <string name="download_resolving">Resolviendo imagen oficial</string>
+    <string name="download_already">Imagen ya descargada</string>
+    <string name="download_rootfs">Descargando rootfs de %1$s</string>
+    <string name="download_cached">Rootfs ya descargado</string>
+    <string name="extract_fs">Extrayendo sistema de archivos</string>
+    <string name="configure_env">Configurando entorno Linux</string>
+    <string name="install_completed">Instalación completada</string>
+    <string name="extracting">Extrayendo</string>
+
+    <string name="styles_title">Estilos</string>
+    <string name="styles_palettes">Paletas de color</string>
+    <string name="styles_fonts">Tipografía</string>
+    <string name="styles_preview">Vista previa</string>
+    <string name="style_palette_default">Predeterminada</string>
+    <string name="style_palette_amoled">AMOLED</string>
+    <string name="style_palette_ocean">Océano</string>
+    <string name="style_palette_nord">Nord</string>
+    <string name="style_palette_gruvbox">Gruvbox</string>
+    <string name="style_palette_solarized">Solarized</string>
+    <string name="style_palette_paper">Papel</string>
+    <string name="style_font_default">Sistema</string>
+    <string name="style_font_sans">Sans</string>
+    <string name="style_font_serif">Serif</string>
+    <string name="style_font_mono">Monoespaciada</string>
+
+    <string name="notification_channel_name">Sesiones ALR</string>
+    <string name="notification_channel_desc">Mantiene las sesiones Linux activas en segundo plano</string>
+    <string name="notification_title_one">ALR · 1 sesión activa</string>
+    <string name="notification_title_many">ALR · %1$d sesiones activas</string>
+    <string name="notification_text">Toca para volver a las terminales</string>
+</resources>

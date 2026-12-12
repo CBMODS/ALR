@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ALR.Base" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowBackground">?attr/alrBg</item>
+        <item name="android:colorAccent">?attr/alrAccent</item>
+        <item name="android:statusBarColor">?attr/alrBg</item>
+        <item name="android:navigationBarColor">?attr/alrBg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColorPrimary">?attr/alrText</item>
+        <item name="android:textColorSecondary">?attr/alrMuted</item>
+        <item name="android:textColorHint">?attr/alrMuted</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="Theme.ALR.Dark" parent="Theme.ALR.Base">
+        <item name="alrBg">@color/dark_bg</item>
+        <item name="alrSurface">@color/dark_surface</item>
+        <item name="alrSurface2">@color/dark_surface2</item>
+        <item name="alrText">@color/dark_text</item>
+        <item name="alrMuted">@color/dark_muted</item>
+        <item name="alrAccent">@color/dark_accent</item>
+        <item name="alrAccentDim">@color/dark_accent_dim</item>
+        <item name="alrDanger">@color/dark_danger</item>
+        <item name="alrBorder">@color/dark_border</item>
+        <item name="alrTerminalBg">@color/dark_terminal_bg</item>
+        <item name="alrTerminalFg">@color/dark_terminal_fg</item>
+    </style>
+
+    <style name="Theme.ALR.Light" parent="Theme.ALR.Base">
+        <item name="alrBg">@color/light_bg</item>
+        <item name="alrSurface">@color/light_surface</item>
+        <item name="alrSurface2">@color/light_surface2</item>
+        <item name="alrText">@color/light_text</item>
+        <item name="alrMuted">@color/light_muted</item>
+        <item name="alrAccent">@color/light_accent</item>
+        <item name="alrAccentDim">@color/light_accent_dim</item>
+        <item name="alrDanger">@color/light_danger</item>
+        <item name="alrBorder">@color/light_border</item>
+        <item name="alrTerminalBg">@color/light_terminal_bg</item>
+        <item name="alrTerminalFg">@color/light_terminal_fg</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.ALR.Palette.Amoled" parent="Theme.ALR.Dark">
+        <item name="alrBg">@color/amoled_bg</item>
+        <item name="alrSurface">@color/amoled_surface</item>
+        <item name="alrSurface2">@color/amoled_surface2</item>
+        <item name="alrText">@color/amoled_text</item>
+        <item name="alrMuted">@color/amoled_muted</item>
+        <item name="alrAccent">@color/amoled_accent</item>
+        <item name="alrAccentDim">@color/amoled_accent_dim</item>
+        <item name="alrDanger">@color/amoled_danger</item>
+        <item name="alrBorder">@color/amoled_border</item>
+        <item name="alrTerminalBg">@color/amoled_terminal_bg</item>
+        <item name="alrTerminalFg">@color/amoled_terminal_fg</item>
+    </style>
+
+    <style name="Theme.ALR.Palette.Ocean" parent="Theme.ALR.Dark">
+        <item name="alrBg">@color/ocean_bg</item>
+        <item name="alrSurface">@color/ocean_surface</item>
+        <item name="alrSurface2">@color/ocean_surface2</item>
+        <item name="alrText">@color/ocean_text</item>
+        <item name="alrMuted">@color/ocean_muted</item>
+        <item name="alrAccent">@color/ocean_accent</item>
+        <item name="alrAccentDim">@color/ocean_accent_dim</item>
+        <item name="alrDanger">@color/ocean_danger</item>
+        <item name="alrBorder">@color/ocean_border</item>
+        <item name="alrTerminalBg">@color/ocean_terminal_bg</item>
+        <item name="alrTerminalFg">@color/ocean_terminal_fg</item>
+    </style>
+
+    <style name="Theme.ALR.Palette.Nord" parent="Theme.ALR.Dark">
+        <item name="alrBg">@color/nord_bg</item>
+        <item name="alrSurface">@color/nord_surface</item>
+        <item name="alrSurface2">@color/nord_surface2</item>
+        <item name="alrText">@color/nord_text</item>
+        <item name="alrMuted">@color/nord_muted</item>
+        <item name="alrAccent">@color/nord_accent</item>
+        <item name="alrAccentDim">@color/nord_accent_dim</item>
+        <item name="alrDanger">@color/nord_danger</item>
+        <item name="alrBorder">@color/nord_border</item>
+        <item name="alrTerminalBg">@color/nord_terminal_bg</item>
+        <item name="alrTerminalFg">@color/nord_terminal_fg</item>
+    </style>
+
+    <style name="Theme.ALR.Palette.Gruvbox" parent="Theme.ALR.Dark">
+        <item name="alrBg">@color/gruvbox_bg</item>
+        <item name="alrSurface">@color/gruvbox_surface</item>
+        <item name="alrSurface2">@color/gruvbox_surface2</item>
+        <item name="alrText">@color/gruvbox_text</item>
+        <item name="alrMuted">@color/gruvbox_muted</item>
+        <item name="alrAccent">@color/gruvbox_accent</item>
+        <item name="alrAccentDim">@color/gruvbox_accent_dim</item>
+        <item name="alrDanger">@color/gruvbox_danger</item>
+        <item name="alrBorder">@color/gruvbox_border</item>
+        <item name="alrTerminalBg">@color/gruvbox_terminal_bg</item>
+        <item name="alrTerminalFg">@color/gruvbox_terminal_fg</item>
+    </style>
+
+    <style name="Theme.ALR.Palette.Solarized" parent="Theme.ALR.Light">
+        <item name="alrBg">@color/solarized_bg</item>
+        <item name="alrSurface">@color/solarized_surface</item>
+        <item name="alrSurface2">@color/solarized_surface2</item>
+        <item name="alrText">@color/solarized_text</item>
+        <item name="alrMuted">@color/solarized_muted</item>
+        <item name="alrAccent">@color/solarized_accent</item>
+        <item name="alrAccentDim">@color/solarized_accent_dim</item>
+        <item name="alrDanger">@color/solarized_danger</item>
+        <item name="alrBorder">@color/solarized_border</item>
+        <item name="alrTerminalBg">@color/solarized_terminal_bg</item>
+        <item name="alrTerminalFg">@color/solarized_terminal_fg</item>
+    </style>
+
+    <style name="Theme.ALR.Palette.Paper" parent="Theme.ALR.Light">
+        <item name="alrBg">@color/paper_bg</item>
+        <item name="alrSurface">@color/paper_surface</item>
+        <item name="alrSurface2">@color/paper_surface2</item>
+        <item name="alrText">@color/paper_text</item>
+        <item name="alrMuted">@color/paper_muted</item>
+        <item name="alrAccent">@color/paper_accent</item>
+        <item name="alrAccentDim">@color/paper_accent_dim</item>
+        <item name="alrDanger">@color/paper_danger</item>
+        <item name="alrBorder">@color/paper_border</item>
+        <item name="alrTerminalBg">@color/paper_terminal_bg</item>
+        <item name="alrTerminalFg">@color/paper_terminal_fg</item>
+    </style>
+
+    <style name="AlrButton" parent="android:Widget.Material.Button">
+        <item name="android:backgroundTint">?attr/alrAccent</item>
+        <item name="android:textColor">#06120A</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:paddingLeft">18dp</item>
+        <item name="android:paddingRight">18dp</item>
+    </style>
+
+    <style name="AlrButtonSecondary" parent="android:Widget.Material.Button.Borderless">
+        <item name="android:textColor">?attr/alrText</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:minHeight">40dp</item>
+    </style>
+
+    <style name="AlrSectionTitle">
+        <item name="android:textColor">?attr/alrMuted</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:paddingTop">18dp</item>
+        <item name="android:paddingBottom">8dp</item>
+    </style>
+
+    <style name="AlrCard">
+        <item name="android:background">?attr/alrSurface</item>
+        <item name="android:padding">14dp</item>
+    </style>
+</resources>
